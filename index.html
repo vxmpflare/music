@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vxmpflare</title>
+    <style>
+        @import url('https://googleapis.com');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #050505;
+            color: #ff3366;
+            font-family: 'Courier Prime', monospace;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.95);
+            border: 1px solid #ff3366;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(255, 51, 102, 0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: lowercase;
+            text-shadow: 0 0 10px #ff3366;
+        }
+
+        p.subtitle {
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: transparent;
+            color: #ff3366;
+            border: 1px solid #ff3366;
+            text-decoration: none;
+            font-family: 'Courier Prime', monospace;
+            font-size: 1rem;
+            text-transform: lowercase;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #ff3366;
+            color: #050505;
+            box-shadow: 0 0 15px #ff3366;
+        }
+
+        /* Embedded Player Section */
+        .music-embed {
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        iframe {
+            width: 100%;
+            height: 180px;
+            border: none;
+            border-radius: 0;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #555;
+            text-transform: lowercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>vxmpflare</h1>
+        <p class="subtitle">// hyperpop beats / underground</p>
+
+        <div class="social-links">
+            <!-- Replace these URLs with your actual profiles -->
+            <a href="https://open.spotify.com/artist/3IsloTO2Uwr9nU8t1MwAg8" class="btn" target="_blank">spotify</a>
+            <a href="https://www.instagram.com/vxmpflare/" class="btn" target="_blank">instagram</a>
+            <a href="https://www.youtube.com/@vxmpflare" class="btn" target="_blank">youtube</a>
+        </div>
+
+        <div class="music-embed">
+            <iframe scrolling="no" frameborder="no" src="https://soundcloud.com"></iframe>
+        </div>
+
+        <div class="footer">
+            vampflare 2026
+        </div>
+    </div>
+
+</body>
+</html>
